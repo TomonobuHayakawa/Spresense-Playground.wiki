@@ -9,3 +9,6 @@ Spresenseを使った遊び場を作ってみた。
 
 '19/05/22
 ・spresense-sketchesのスケッチも移動。
+
+
+上記に伴い、双方のforkは削除する予定。
